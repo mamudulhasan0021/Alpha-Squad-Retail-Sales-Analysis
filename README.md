@@ -1,6 +1,6 @@
 # Alpha Squad — Retail Sales & Profitability Analysis
 
-![Project Dashboard](Dashboard/Main_Dashboard.png)
+![Project Dashboard](Main_Interactive_Dashboard.png)
 
 ## 📊 Project Overview
 
