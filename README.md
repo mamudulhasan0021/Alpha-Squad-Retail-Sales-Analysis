@@ -100,7 +100,7 @@ The project was completed and presented under the collective name of Alpha Squad
 
 ## 🎥 Live Dashboard Demonstration
 
-[Watch Project Demo Video](INSERT_YOUTUBE_LINK)
+[Watch Project Demo Video](Video/Interactive_Dashboard_video.mp4)
 
 ## 📚 Project Presentation
 
